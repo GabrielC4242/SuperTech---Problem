@@ -1,0 +1,48 @@
+-------------------------------------------------------------------------------------------
+Problematica de SuperTech
+
+La empresa SuperTech esta teniendo problemas de conversion de monedas de Euro y USD a peso mexicano debido a 
+error humano por ingreso de datos de manera manual
+
+-------------------------------------------------------------------------------------------
+
+Algoritmo
+
+0- Definir el ratio de conversion USD to MEX / EUR to MEX
+1- Solicitar al usuario el tipo de conversion EUR to MEX / USD to MEX
+2- Solicitar al usuario el monto a convertir
+3- Realizar la conversion segun el tipo de cambio del momento
+4- Mostrar la conversion al usuario
+
+-------------------------------------------------------------------------------------------
+
+Pseudocodigo
+
+Iniciar programa - 
+
+0-  Definir tipo_de_cambio_USD_to_MEX: 23.70
+    Definir tipo_de_cambio_EUR_to_MEX: 20.75
+
+1- Solicitar al usuario el tipo de conversion EUR to MEX / USD to MEX
+Mostrar mensaje: "Por favor indique el tipo de cambio que quiere utilizar USD o EUR: "
+
+2- Solicitar al usuario el monto a convertir
+Mostrar mensaje: "Por favor indique el monto_a_convertir de moneda que quiera converti: "
+
+3- Realizar la conversion segun el tipo de cambio del momento
+
+    Si tipo_de_cambio_EUR_to_MEX == EUR
+        Calcular resultado = tipo_de_cambio_EUR_to_MEX * monto_a_convertir
+    Mostrar: "El resultado de la conversion de EUR to MEX es: ", resultado"
+    Sino si tipo_de_cambio_USD_to_MEX == USD
+        Calcular resultado = tipo_de_cambio_USD_to_MEX * monto_a_convertir
+    Mostrar: "El resultado de la conversion de USD to MEX es: ", resultado" 
+    Sino: Mostrar: "Tipo de conversion no disponible" 
+
+Fin del programa
+
+
+-------------------------------------------------------------------------------------------
+
+
+Diagrama de Flujos
